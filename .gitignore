@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+dist-server
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Database
+server/db/*.db
+server/db/*.db-shm
+server/db/*.db-wal
+dist-server/db/*.db
+dist-server/db/*.db-shm
+dist-server/db/*.db-wal
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea
+*.swp
+*.swo

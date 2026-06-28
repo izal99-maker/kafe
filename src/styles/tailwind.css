@@ -1,0 +1,18 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+
+@import 'tw-animate-css';
+
+@theme {
+  --color-primary-sage: #2ABDB9;
+  --color-bg-oatmeal: #F9F8F6;
+  --color-surface-white: #FFFFFF;
+  --color-text-navy: #2B2D42;
+  --color-text-muted: #8D99AE;
+  --color-accent-peach: #F4A261;
+  --font-display: "Quicksand", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --radius-card: 24px;
+  --radius-button: 12px;
+  --shadow-soft: 0 12px 40px rgba(43, 45, 66, 0.04);
+}
